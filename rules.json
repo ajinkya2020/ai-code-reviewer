@@ -1,0 +1,15 @@
+{
+  "rules": [
+    "TypeScript: prefer explicit types for public functions",
+    "Use null/undefined guards for optional properties before access",
+    "Avoid string concatenation for code generation; use safe builders/escapes",
+    "Favor pure functions and single-responsibility",
+    "Prefer immutable data (const) unless mutation intended",
+    "Consistent quote style based on project (single or double)",
+    "Avoid duplicated logic; extract helpers for reuse",
+    "Ensure operations are idempotent when modifying ASTs",
+    "Security: never trust un-sanitized input, escape quotes",
+    "Performance: avoid unnecessary traversals of large ASTs",
+    "Documentation: add JSDoc for exported functions and tricky branches"
+  ]
+}
